@@ -4,7 +4,7 @@ import discord
 TOKEN = os.getenv("DISCORD_TOKEN")
 
 if not TOKEN:
-    raise RuntimeError("Ultra Reward token is missing!")
+    raise RuntimeErr Reward token is missing!")
 
 intents = discord.Intents.default()
 
