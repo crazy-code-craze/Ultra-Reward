@@ -4,7 +4,7 @@ import discord
 TOKEN = os.getenv("DISCORD_TOKEN")
 
 if not TOKEN:
-    raise RuntimeErr Reward token is missing!")
+    raise RuntimeError("Ultra Reward token is missing!")
 
 intents = discord.Intents.default()
 
@@ -13,7 +13,7 @@ bot = discord.Client(intents=intents)
 
 @bot.event
 async def on_ready():
-    print(f"Ultra Reward is online as {bot.user
+    print(f"Ultra Reward is online as {bot.user}!")
 
 
 bot.run(TOKEN)
