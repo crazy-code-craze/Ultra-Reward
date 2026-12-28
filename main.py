@@ -13,7 +13,7 @@ bot = discord.Client(intents=intents)
 
 @bot.event
 async def on_ready():
-    print(f"Ultra Reward is online as {bot.user}!")
+    print(f"Ultra Reward is online as {bot.user
 
 
 bot.run(TOKEN)
