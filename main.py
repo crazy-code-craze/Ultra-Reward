@@ -1,5 +1,6 @@
 import os
 import discord
+from database import database
 
 TOKEN = os.getenv("DISCORD_TOKEN")
 
